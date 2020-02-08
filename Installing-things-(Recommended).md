@@ -1,0 +1,1 @@
+This is the recommended way to get setup but you are more than welcome to use any other way you choose. Support for other methods will be limited. 
