@@ -1,6 +1,6 @@
 This is the recommended way to get setup but you are more than welcome to use any other way you choose. Support for other methods will be limited. 
 
-## Pre-requisites
+## Prerequisites
 
 Because of operating systems, there are slightly different instructions for Windows. However, there are some general instructions that apply to all operating systems. 
 
@@ -10,8 +10,9 @@ Because of operating systems, there are slightly different instructions for Wind
 1. Install [Poetry](https://python-poetry.org/docs/)
 1. Install [RabbitMQ](https://www.rabbitmq.com/download.html)
 
+## Dependencies 
 
-## If you have `bash` (MacOS/Linux/["Windows Subsystem for Linux"](https://docs.microsoft.com/en-us/windows/wsl/install-win10))
+### If you have `bash` (MacOS/Linux/["Windows Subsystem for Linux"](https://docs.microsoft.com/en-us/windows/wsl/install-win10))
 
 **NOTE: THIS IS CURRENTLY UNTESTED**
 
@@ -26,7 +27,7 @@ Because of operating systems, there are slightly different instructions for Wind
 
 Assuming you followed the ["optional" instructions for pyenv-virtualenv](https://github.com/pyenv/pyenv-virtualenv#activate-virtualenv), whenever you navigate to the repository in your terminal, it _should_ automatically activate the environment, meaning you shouldn't need to run `pyenv activate` (or something similar).
 
-## If you don't have `bash` (Windows)
+### If you don't have `bash` (Windows)
 
 If you don't have bash, consider installing the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). If you _really_ don't want to install that **[to be added]**.
 
