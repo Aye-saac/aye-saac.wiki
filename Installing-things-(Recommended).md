@@ -19,7 +19,7 @@ Because of operating systems, there are slightly different instructions for Wind
 1. Install [pyenv](https://github.com/pyenv/pyenv) or similar
 1. Install [pyenv-virtualenv](https://github.com/pyenv/pyenv-virtualenv) WITH the optional steps
 1. Clone the repo and navigate to the folder
-1. Install recommended python version: `pyenv install python-3.7.5`
+1. Install recommended python version: `pyenv install 3.7.5`
 1. Create a virtual environment to prevent packages populating your base: `pyenv virutalenv 3.7.5 ayesaac-3.7.5`
 1. Set the local python version in the repo folder: `pyenv local ayesaac-3.7.5`
 1. Install the dependencies with `poetry install`
