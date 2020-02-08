@@ -5,7 +5,7 @@
 1. Install [Git LFS](https://github.com/git-lfs/git-lfs/wiki/Installation).
 1. Install Python 3.7
 1. Upgrade pip >= 20.0.2 using `pip3 install —-upgrade pip`
-1. Install [RabbitMQ](https://www.rabbitmq.com/download.html
+1. Install [RabbitMQ](https://www.rabbitmq.com/download.html)
 
 ## Installation
 
