@@ -4,7 +4,7 @@ This is the recommended way to get setup but you are more than welcome to use an
 
 Because of operating systems, there are slightly different instructions for Windows. However, there are some general instructions that apply to all operating systems. 
 
-*Note: If you wish to know, you can check out the details for why certain things are needed.*
+*Note: If you wish to know, you can check out [the details for why certain things are needed](https://github.com/Aye-saac/aye-saac/wiki/Why-we-use-certain-things).*
 
 1. Install [Git LFS](https://github.com/git-lfs/git-lfs/wiki/Installation).
 1. Install [Poetry](https://python-poetry.org/docs/)
