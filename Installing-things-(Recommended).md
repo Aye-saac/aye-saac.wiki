@@ -7,7 +7,6 @@ Because of operating systems, there are slightly different instructions for Wind
 *Note: If you wish to know, you can check out [the details for why certain things are needed](https://github.com/Aye-saac/aye-saac/wiki/Why-we-use-certain-things).*
 
 1. Install [Git LFS](https://github.com/git-lfs/git-lfs/wiki/Installation).
-1. Install [Poetry](https://python-poetry.org/docs/)
 1. Install [RabbitMQ](https://www.rabbitmq.com/download.html)
 
 ## Dependencies 
@@ -18,14 +17,20 @@ Because of operating systems, there are slightly different instructions for Wind
 
 1. Install [pyenv](https://github.com/pyenv/pyenv) or similar
 1. Install [pyenv-virtualenv](https://github.com/pyenv/pyenv-virtualenv) WITH the optional steps
-1. Clone the repo and navigate to the folder
 1. Install recommended python version: `pyenv install 3.7.5`
+1. Set the installed version of python to the global version: `pyenv global 3.7.5`
+1. Install [Poetry](https://python-poetry.org/docs/) 
+1. Clone the repo and navigate to the folder
 1. Create a virtual environment to prevent packages populating your base: `pyenv virutalenv 3.7.5 ayesaac-3.7.5`
 1. Set the local python version in the repo folder: `pyenv local ayesaac-3.7.5`
 1. Install the dependencies with `poetry install`
 1. Done. 
 
 Assuming you followed the ["optional" instructions for pyenv-virtualenv](https://github.com/pyenv/pyenv-virtualenv#activate-virtualenv), whenever you navigate to the repository in your terminal, it _should_ automatically activate the environment, meaning you shouldn't need to run `pyenv activate` (or something similar).
+
+#### Installing poetry on Linux systems
+
+
 
 ### If you don't have `bash` (Windows)
 
