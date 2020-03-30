@@ -8,6 +8,7 @@ Because of operating systems, there are slightly different instructions for Wind
 
 1. Install [Git LFS](https://github.com/git-lfs/git-lfs/wiki/Installation).
 1. Install [RabbitMQ](https://www.rabbitmq.com/download.html)
+1. Install Portaudio if you're not on Windows so Pyaudio will install: ( https://people.csail.mit.edu/hubert/pyaudio/#downloads )
 1. Ensure your GitHub account has access to the [secret Alana utils repository](https://github.com/Hangsii/secret_alana_utils). _Note: if you cannot see the repository, you do not have access._ 
 
 _Note: If you issues with installing the utils package, maybe try using ssh?_
