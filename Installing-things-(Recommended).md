@@ -24,7 +24,7 @@ _Note: If you issues with installing the utils package, maybe try using ssh?_
 1. Install [Poetry](https://python-poetry.org/docs/) 
 1. Clone the repo and navigate to the folder
 1. (Hopefully temporary!) Inside this folder, clone the [Alana utils repository](https://github.com/Hangsii/secret_alana_utils)
-1. Create a virtual environment to prevent packages populating your base: `pyenv virutalenv 3.7.5 ayesaac-3.7.5`
+1. Create a virtual environment to prevent packages populating your base: `pyenv virtualenv 3.7.5 ayesaac-3.7.5`
 1. Set the local python version in the repo folder: `pyenv local ayesaac-3.7.5`
 1. Install the dependencies with `poetry install`
 1. Done. 
