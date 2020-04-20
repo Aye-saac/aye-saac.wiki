@@ -6,7 +6,8 @@
 1. Get the `NEW_IMAGE_ID` of the _main_ image from `docker images`
 1. Export the image `docker save NEW_IMAGE_ID | gzip ayesaac.tar.gz`
 
-## Upload the new image
+
+## Upload the new image
 
 1. Connect to the droplet via SFTP
 1. Make sure you are in the `root/` folder
