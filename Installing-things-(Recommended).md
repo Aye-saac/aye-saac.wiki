@@ -23,18 +23,10 @@ Because of operating systems, there are slightly different instructions for Wind
 
 ### If you are having issues with Mac OS 11+
 
-Update `pip`, `setuptools` and `wheel` within the Poetry-created virtualenv manually, then try again.
+Update `pip`, `setuptools`, and `wheel` within the Poetry-created virtualenv manually, then try again.
 
 
 
 
 
 
-
-### If you don't have `bash` (Windows)
-
-If you don't have bash, consider installing the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). If you _really_ don't want to install that **[to be added]**.
-
-## Setup with an IDE
-
-As _pyenv-virtualenv_ is like virtualenv, IDEs like PyCharm should work nicely with your environment. I used [this answer from StackOverflow](https://stackoverflow.com/a/51545578) to get my PyCharm working properly. 
