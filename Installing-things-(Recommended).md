@@ -23,8 +23,8 @@ Because of operating systems, there are slightly different instructions for Wind
 
 ### If you are having issues with Mac OS 11+
 
-Update `pip`, `setuptools`, and `wheel` within the Poetry-created virtualenv manually, then try again.
-
+- Update `pip`, `setuptools`, and `wheel` within the Poetry-created virtualenv manually, then try again.
+- If you're having issues installing tensorflow, and with grpcio specifically, I followed [these instructions](https://github.com/grpc/grpc/issues/24677#issuecomment-729983060)
 
 
 
