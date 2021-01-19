@@ -8,7 +8,7 @@ Because of operating systems, there are slightly different instructions for Wind
 
 1. Install [Git LFS](https://github.com/git-lfs/git-lfs/wiki/Installation).
 1. Install [RabbitMQ](https://www.rabbitmq.com/download.html)
-1. Install [pyenv](https://github.com/pyenv/pyenv) with the Python version mentioned in `.python-version`
+1. Install [pyenv](https://github.com/pyenv/pyenv)
 1. Install [Poetry](https://python-poetry.org/docs/) 
 1. Install Portaudio if you're not on Windows so Pyaudio will install: ( https://people.csail.mit.edu/hubert/pyaudio/#downloads )
 1. Install [HDF5](https://www.hdfgroup.org/downloads/hdf5) (needed for TensorFlow)
@@ -16,7 +16,7 @@ Because of operating systems, there are slightly different instructions for Wind
 ## Dependencies 
 
 1. Clone the repo and navigate to the folder
-1. Set the local python version in the repo folder: `pyenv local 3.8.6`
+1. Get the right Python version with `pyenv install`
 1. Install the dependencies with `poetry install` — Poetry automatically creates a virtualenv for the project, so you don't _need_ to do that separately.
 1. Done. 
 
