@@ -1,4 +1,4 @@
-This is the recommended way to get setup but you are more than welcome to use any other way you choose. Support for other methods will be limited. 
+You can either work by installing all the dependencies yourself, or you can just use Docker. 
 
 ## Prerequisites
 
@@ -10,7 +10,6 @@ Because of operating systems, there are slightly different instructions for Wind
 1. Install [RabbitMQ](https://www.rabbitmq.com/download.html)
 1. Install [pyenv](https://github.com/pyenv/pyenv)
 1. Install [Poetry](https://python-poetry.org/docs/) 
-1. Install Portaudio if you're not on Windows so Pyaudio will install: ( https://people.csail.mit.edu/hubert/pyaudio/#downloads )
 1. Install [HDF5](https://www.hdfgroup.org/downloads/hdf5) (needed for TensorFlow)
 
 ## Dependencies 
