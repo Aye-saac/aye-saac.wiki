@@ -11,7 +11,7 @@ Because of operating systems, there are slightly different instructions for Wind
 1. Install [pyenv](https://github.com/pyenv/pyenv) with the Python version mentioned in `.python-version`
 1. Install [Poetry](https://python-poetry.org/docs/) 
 1. Install Portaudio if you're not on Windows so Pyaudio will install: ( https://people.csail.mit.edu/hubert/pyaudio/#downloads )
-1. Install [HDF5](https://www.hdfgroup.org/downloads/hdf5) however you choose.
+1. Install [HDF5](https://www.hdfgroup.org/downloads/hdf5) (needed for TensorFlow)
 
 ## Dependencies 
 
