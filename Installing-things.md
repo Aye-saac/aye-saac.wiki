@@ -1,4 +1,4 @@
-You can either work by installing all the dependencies yourself, or you can just use Docker. 
+You can either work by installing all the dependencies yourself, or you can just use Docker and **all of these steps are unneeded**.
 
 ## Prerequisites
 
@@ -17,6 +17,7 @@ Because of operating systems, there are slightly different instructions for Wind
 1. Clone the repo and navigate to the folder
 1. Get the right Python version with `pyenv install`
 1. Install the dependencies with `poetry install` — Poetry automatically creates a virtualenv for the project, so you don't _need_ to do that separately.
+1. Run any "download" scripts within [`scripts/`](https://github.com/Aye-saac/aye-saac/tree/main/scripts) to download models to local files.  
 1. Done. 
 
 
